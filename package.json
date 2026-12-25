@@ -24,7 +24,7 @@
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
     "adm-zip": "^0.6.1",
-    "axios": "^1.13.5"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
